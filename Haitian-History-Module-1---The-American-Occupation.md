@@ -2,7 +2,7 @@ Welcome to the VR-HaitianHistoryGallery1-AmericanOccupation wiki!
 
 We can see below some screen captures from the running application:
 
-![a](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(27).png)
+![Entrée Pavillon 1](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(27).png)
 
 ![b](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(28).png)
 
