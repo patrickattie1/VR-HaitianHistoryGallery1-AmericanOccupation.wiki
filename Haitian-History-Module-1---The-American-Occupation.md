@@ -37,7 +37,3 @@ We can see below some screen captures from the running application:
 **Photo 9**
 
 ![j](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(57).png)
-
-**Photo 10**
-
-![e](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(58).png)
