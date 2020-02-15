@@ -40,4 +40,4 @@ We can see below some screen captures from the running application:
 
 **Photo 10**
 
-![e](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(58).png
+![e](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(58).png)
