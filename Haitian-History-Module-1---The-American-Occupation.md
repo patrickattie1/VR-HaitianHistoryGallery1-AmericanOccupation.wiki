@@ -8,40 +8,36 @@ We can see below some screen captures from the running application:
 
 **Photo 2**
 
-![b](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(28).png)
+![c](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(48).png)
 
-**Intérieur Pavillon 1**
+**Photo 3**
 
-![c](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(29).png)
+![d](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(49).png)
 
-**Intérieur Pavillon 1 (vidéo noir et blanc)**
+**Photo 4**
 
-![d](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(30).png)
+![k](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(50).png)
 
-**Entrée Pavillon 2**
+**Photo 5**
 
-![k](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(37).png)
+![f](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(51).png)
 
-**Intérieur Pavillon 2**
+**Photo 6**
 
-![f](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(32).png)
+![g](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(52).png)
 
-**Intérieur Pavillon 2**
+**Photo 7**
 
-![g](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(33).png)
+![h](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(53).png)
 
-**Intérieur Pavillon 2**
+**Photo 8**
 
-![h](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(34).png)
+![i](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(54).png)
 
-**Intérieur Pavillon 2**
+**Photo 9**
 
-![i](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(35).png)
+![j](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(57).png)
 
-**Intérieur Pavillon 2**
+**Photo 10**
 
-![j](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(36).png)
-
-**Entrée Pavillon 3**
-
-![e](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(31).png)
+![e](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(58).png
