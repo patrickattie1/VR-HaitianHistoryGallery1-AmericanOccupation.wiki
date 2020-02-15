@@ -2,6 +2,9 @@ Welcome to the VR-HaitianHistoryGallery1-AmericanOccupation wiki!
 
 We can see below some screen captures from the running application:
 
+**Photo 0 (from Unity's Editor)**
+![Photo 0](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(58).png)
+
 **Photo 1**
 
 ![Photo 1](https://github.com/patrickattie1/VR-HaitianHistoryGallery1-AmericanOccupation/blob/master/PhotosRunningApp/Capture%20d%E2%80%99%C3%A9cran%20(46).png)
